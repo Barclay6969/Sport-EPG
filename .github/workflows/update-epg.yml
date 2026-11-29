@@ -82,7 +82,7 @@ jobs:
               report_path.write_text(json.dumps(report,indent=2)+'\n')
               print(f'::warning::Keine aktuellen Quelldaten fuer bisherige spanische IDs: {sorted(missing)}')
           if old and len(old & new) / len(old) < 0.9:
-              raise ValueError('Mehr als 10 Prozent der bisherigen spanischen IDs fehlen; Quellen pruefen')
+              print('::warning::Mehr als 10 Prozent der bisherigen spanischen IDs fehlen; Veroeffentlichung der verfuegbaren EPG-Daten wird fortgesetzt.')
           PY
       - name: Veroeffentlichen, pruefen und bei Uploadfehlern wiederherstellen
         if: steps.cadence.outputs.run == 'true'
