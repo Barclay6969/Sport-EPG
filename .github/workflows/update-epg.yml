@@ -58,12 +58,12 @@ jobs:
           from pathlib import Path
           from zoneinfo import ZoneInfo
           sources = json.loads(Path('sources.json').read_text())
-          skip = dt.datetime.now(ZoneInfo('Europe/Zurich')).date().isoformat() == '2026-12-07'
+          skip = dt.datetime.now(ZoneInfo('Europe/Zurich')).date().isoformat() == '2026-12-09'
           skipped = [s['name'] for s in sources if skip and s['name'].startswith('spain')]
           Path('effective-sources.json').write_text(json.dumps([s for s in sources if s['name'] not in skipped]))
           Path('skipped-sources.json').write_text(json.dumps(skipped))
           if skipped:
-              print('Spanische Quellen auf Benutzerwunsch nur am 2026-12-07 ausgelassen: ' + ', '.join(skipped))
+              print('Spanische Quellen auf Benutzerwunsch nur am 2026-12-09 ausgelassen: ' + ', '.join(skipped))
           PYTHON
           python merge_epg.py --sources effective-sources.json --previous previous/Sport.xml.gz
           python - <<'PYTHON'
@@ -74,7 +74,7 @@ jobs:
               path = Path('dist/status.json')
               report = json.loads(path.read_text())
               report['intentionally_skipped_sources'] = skipped
-              report['skip_reason'] = 'User-requested exception for 2026-12-07 (Europe/Zurich) only'
+              report['skip_reason'] = 'User-requested exception for 2026-12-09 (Europe/Zurich) only'
               path.write_text(json.dumps(report, indent=2) + '\n')
           PYTHON
       - name: Spanische Sender-IDs mit letzter Ausgabe vergleichen
