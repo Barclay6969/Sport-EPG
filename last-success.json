@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T08:12:23.118112+00:00",
+  "generated_at": "2026-12-17T17:04:00.917197+00:00",
   "sources": [
     {
       "name": "rytecTNT_Basic.xz",
       "sha256": "c09604a79a4bedc8395606069814c6fb753c659ff7a4b8bdcd7a6d37b54167d5",
       "channels": 62,
       "programmes": 14394,
-      "future_programmes": 13836,
+      "future_programmes": 12964,
       "invalid_programmes": 16,
       "outdated": false
     },
@@ -15,7 +15,7 @@
       "sha256": "6a26a2fe926926f03839db5b9e92afcc40e2744626872764c4f6655289a9fe75",
       "channels": 44,
       "programmes": 14589,
-      "future_programmes": 13886,
+      "future_programmes": 12944,
       "invalid_programmes": 0,
       "outdated": false
     },
@@ -24,7 +24,7 @@
       "sha256": "5e3d65abc185690e5fd984611199c93e6e15b55b48980fd656f6a79226b14293",
       "channels": 67,
       "programmes": 10058,
-      "future_programmes": 9469,
+      "future_programmes": 8688,
       "invalid_programmes": 9,
       "outdated": false
     },
@@ -33,7 +33,7 @@
       "sha256": "cbc18c873945b367cc3def9115774b5d1ff1f5ad5dc436fa517c63c09e4e566a",
       "channels": 29,
       "programmes": 2424,
-      "future_programmes": 2332,
+      "future_programmes": 2194,
       "invalid_programmes": 0,
       "outdated": false
     },
@@ -42,7 +42,7 @@
       "sha256": "634af03d30581bb73c4b241a35858914c1ccfd6d63375f7006681ebb2d3266fd",
       "channels": 139,
       "programmes": 27320,
-      "future_programmes": 25993,
+      "future_programmes": 24338,
       "invalid_programmes": 234,
       "outdated": false
     },
@@ -51,7 +51,7 @@
       "sha256": "f479c4d634ffa047d61d1c3b165719a37f9941c786091269899a96f27c98779c",
       "channels": 44,
       "programmes": 13129,
-      "future_programmes": 12484,
+      "future_programmes": 11735,
       "invalid_programmes": 0,
       "outdated": false
     },
@@ -60,7 +60,7 @@
       "sha256": "73758ed2b6f525567e4baf7537afe967a5d707eab62b4ae4903ec3fae7bbee71",
       "channels": 39,
       "programmes": 3608,
-      "future_programmes": 3336,
+      "future_programmes": 3066,
       "invalid_programmes": 0,
       "outdated": false
     },
@@ -69,17 +69,17 @@
       "sha256": "efb879f718d867d9aa720ceba599b3af783997e3ad526606a845b2d94d137b54",
       "channels": 88,
       "programmes": 20700,
-      "future_programmes": 19765,
+      "future_programmes": 18646,
       "invalid_programmes": 7,
       "outdated": false
     },
     {
       "name": "rytecBE_NL_Common.xz",
-      "sha256": "848f99193bf05246ca2fce78cc8cd8160cfbdfa02a8c6acc6427d8d0a73cc4ca",
+      "sha256": "a8550908d61e8795c1c7ed493c188a472c4a7fdc2ad8c8b360050b6f6995a595",
       "channels": 31,
-      "programmes": 12268,
-      "future_programmes": 11697,
-      "invalid_programmes": 19,
+      "programmes": 12351,
+      "future_programmes": 11097,
+      "invalid_programmes": 25,
       "outdated": false
     },
     {
@@ -87,7 +87,7 @@
       "sha256": "3e5e7ff78a327fb8d5d1e22f59f87513e1b987712bdf0fa26908304796e07f70",
       "channels": 46,
       "programmes": 5952,
-      "future_programmes": 5585,
+      "future_programmes": 5166,
       "invalid_programmes": 0,
       "outdated": false
     },
@@ -96,16 +96,16 @@
       "sha256": "b9b932bdee00596985bb50750fd474f1a3526d282f625309707b39c18581ca8f",
       "channels": 121,
       "programmes": 10062,
-      "future_programmes": 9592,
+      "future_programmes": 9071,
       "invalid_programmes": 29,
       "outdated": false
     },
     {
       "name": "rytecDE_Common.xz",
-      "sha256": "7886c01d0ea01983f78da070f2489617729dbde3da80230be6b3786a964176db",
+      "sha256": "76e664202d139b004a3d1e4074396bad92f329d27ad564b385fa36713424f955",
       "channels": 86,
-      "programmes": 16466,
-      "future_programmes": 15633,
+      "programmes": 16460,
+      "future_programmes": 14769,
       "invalid_programmes": 26,
       "outdated": false
     },
@@ -114,7 +114,7 @@
       "sha256": "a645fd1e3d66bb6f094273d1a747041d843776876c758ae7bbf9dd5ad0fcce26",
       "channels": 62,
       "programmes": 14984,
-      "future_programmes": 14224,
+      "future_programmes": 13586,
       "invalid_programmes": 0,
       "outdated": false
     },
@@ -123,7 +123,7 @@
       "sha256": "45cf399654554302006480555c69aa92cf5e14706f0b7371667046e047d87424",
       "channels": 38,
       "programmes": 8852,
-      "future_programmes": 8431,
+      "future_programmes": 7922,
       "invalid_programmes": 0,
       "outdated": false
     },
@@ -132,16 +132,259 @@
       "sha256": "258027a842b33e590528747583f86515969c7562ac41cb05dfa5dec3e9761028",
       "channels": 91,
       "programmes": 21549,
-      "future_programmes": 20454,
+      "future_programmes": 19203,
       "invalid_programmes": 10,
       "outdated": false
     }
   ],
-  "conflicts": 427,
-  "channels": 982,
-  "programmes": 195515,
-  "xml_sha256": "4261f287af078f90a7b18cca8712c71b7e63c65b8b20df88d2748fa279f865e2",
-  "gz_sha256": "7cb8b9d17fca33005a58a3899d05a33790629ddef1de1f50323a5f9a46f0b334",
+  "conflicts": 425,
+  "supplements": {
+    "sources": [
+      {
+        "source": "existing:SkySport1.de",
+        "channel": "SSS Sport 1 DE",
+        "status": "added",
+        "added": 26
+      },
+      {
+        "source": "existing:SkySport2.de",
+        "channel": "SSS Sport 2 DE",
+        "status": "added",
+        "added": 42
+      },
+      {
+        "source": "existing:SkySportNewsHD.de",
+        "channel": "Sky Sport News DE",
+        "status": "added",
+        "added": 146
+      },
+      {
+        "source": "existing:SkySportTennis.de",
+        "channel": "SSS Sport Tennis DE",
+        "status": "added",
+        "added": 120
+      },
+      {
+        "source": "existing:SkySportTopEvent.de",
+        "channel": "SSS Sport Top Event DE",
+        "status": "added",
+        "added": 123
+      },
+      {
+        "source": "existing:SkySportPremierLeague.de",
+        "channel": "SSS Sport Premier Leaque DE",
+        "status": "added",
+        "added": 239
+      },
+      {
+        "source": "existing:SkySportF1.de",
+        "channel": "SSS Sport F1 DE",
+        "status": "added",
+        "added": 130
+      },
+      {
+        "source": "existing:SkySportMix.de",
+        "channel": "SSS Sport Mix DE",
+        "status": "added",
+        "added": 128
+      },
+      {
+        "source": "existing:SkySportGolf.de",
+        "channel": "SSS Sport Golf DE",
+        "status": "added",
+        "added": 102
+      },
+      {
+        "source": "existing:beinSports1.fr",
+        "channel": "beINSport1.fr",
+        "status": "added",
+        "added": 130
+      },
+      {
+        "source": "existing:beinSports2.fr",
+        "channel": "beINSport2.fr",
+        "status": "added",
+        "added": 116
+      },
+      {
+        "source": "existing:beinSports3.fr",
+        "channel": "beINSport3.fr",
+        "status": "added",
+        "added": 89
+      },
+      {
+        "source": "existing:Bein4Max.fr",
+        "channel": "BeInSportMax4.fr",
+        "status": "added",
+        "added": 45
+      },
+      {
+        "source": "existing:Bein5Max.fr",
+        "channel": "BeInSportMax5.fr",
+        "status": "added",
+        "added": 42
+      },
+      {
+        "source": "existing:Bein6Max.fr",
+        "channel": "BeInSportMax6.fr",
+        "status": "added",
+        "added": 41
+      },
+      {
+        "source": "existing:Bein7Max.fr",
+        "channel": "BeInSportMax7.fr",
+        "status": "added",
+        "added": 40
+      },
+      {
+        "source": "existing:Bein8Max.fr",
+        "channel": "BeInSportMax8.fr",
+        "status": "added",
+        "added": 38
+      },
+      {
+        "source": "existing:Bein9Max.fr",
+        "channel": "BeInSportMax9.fr",
+        "status": "added",
+        "added": 37
+      },
+      {
+        "source": "OpenEPG Austria",
+        "channels": [
+          {
+            "id": "SkySportAustria2.at",
+            "status": "added",
+            "added": 6
+          },
+          {
+            "id": "SkySportAustria3.at",
+            "status": "added",
+            "added": 6
+          },
+          {
+            "id": "SkySportAustria4.at",
+            "status": "added",
+            "added": 6
+          },
+          {
+            "id": "SkySportAustria5.at",
+            "status": "added",
+            "added": 9
+          },
+          {
+            "id": "SkySportAustria6.at",
+            "status": "added",
+            "added": 9
+          },
+          {
+            "id": "SkySportAustria7.at",
+            "status": "added",
+            "added": 9
+          }
+        ],
+        "status": "checked"
+      },
+      {
+        "source": "EPGShare UK",
+        "channels": [
+          {
+            "id": "TNTSports1.uk",
+            "status": "added",
+            "added": 38
+          },
+          {
+            "id": "TNTSports2.uk",
+            "status": "added",
+            "added": 58
+          },
+          {
+            "id": "TNTSports3.uk",
+            "status": "added",
+            "added": 54
+          },
+          {
+            "id": "TNTSports4.uk",
+            "status": "added",
+            "added": 69
+          },
+          {
+            "id": "Sky Sports Football HD UK",
+            "status": "added",
+            "added": 101
+          },
+          {
+            "id": "ITV2 HD UK",
+            "status": "added",
+            "added": 68
+          },
+          {
+            "id": "ITV3 HD UK",
+            "status": "added",
+            "added": 44
+          },
+          {
+            "id": "ITV4 HD UK",
+            "status": "added",
+            "added": 52
+          },
+          {
+            "id": "Racing UK",
+            "status": "added",
+            "added": 48
+          }
+        ],
+        "status": "checked"
+      },
+      {
+        "source": "EPGShare beIN MENA",
+        "channels": [
+          {
+            "id": "beIN Sports 1 ARB",
+            "status": "added",
+            "added": 29
+          },
+          {
+            "id": "beIN Sports 2 ARB",
+            "status": "added",
+            "added": 15
+          },
+          {
+            "id": "beIN Sports 3 ARB",
+            "status": "added",
+            "added": 19
+          },
+          {
+            "id": "beIN Sports 4 ARB",
+            "status": "added",
+            "added": 22
+          },
+          {
+            "id": "beIN Sports 5 ARB",
+            "status": "added",
+            "added": 18
+          },
+          {
+            "id": "beIN Sports 6 ARB",
+            "status": "added",
+            "added": 14
+          },
+          {
+            "id": "beIN Sports 7 ARB",
+            "status": "added",
+            "added": 14
+          }
+        ],
+        "status": "checked"
+      }
+    ],
+    "channels_added": 40,
+    "programmes_added": 2342,
+    "unresolved": []
+  },
+  "channels": 1022,
+  "programmes": 197936,
+  "xml_sha256": "949d941519e1ef0e9aaa9b86c8a9bdcf1f385c583b6eec715e154250e69d3742",
+  "gz_sha256": "4a1afe43c2aa15ea433a156202b01c78032d221b06799ab8ed8a8818132c5bdd",
   "intentionally_skipped_sources": [
     "spain1.xml",
     "spain2.xml",
