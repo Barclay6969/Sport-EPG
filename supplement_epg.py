@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 
 UTC = dt.timezone.utc
 MAX_BYTES = 64 * 1024 * 1024
+MAX_XML_BYTES = 128 * 1024 * 1024
 
 def stamp(value):
     return dt.datetime.strptime(value, '%Y%m%d%H%M%S %z').astimezone(UTC)
@@ -22,8 +23,8 @@ def fetch(url):
     if data.startswith(b'\x1f\x8b'):
         import io
         with gzip.GzipFile(fileobj=io.BytesIO(data)) as stream:
-            data = stream.read(MAX_BYTES + 1)
-    if len(data) > MAX_BYTES:
+            data = stream.read(MAX_XML_BYTES + 1)
+    if len(data) > MAX_XML_BYTES:
         raise ValueError('Feed exceeds XML limit')
     return data
 

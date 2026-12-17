@@ -128,6 +128,13 @@
       "names": [
         "beIN Sports MAX 9 FHD FR"
       ]
+    },
+    {
+      "source_id": "Bein10Max.fr",
+      "id": "BeInSportMax10.fr",
+      "names": [
+        "beIN Sports MAX 10 FHD FR"
+      ]
     }
   ],
   "sources": [
@@ -255,6 +262,146 @@
           "names": [
             "Racing FHD UK"
           ]
+        },
+        {
+          "source_id": "TNT.Sports.1.HD.uk",
+          "id": "BT Sport 1 UK",
+          "names": [
+            "BT Sport 1 FHD UK",
+            "BT Sport 1 HD UK",
+            "BT Sport 1 UK"
+          ]
+        },
+        {
+          "source_id": "TNT.Sports.2.HD.uk",
+          "id": "BT Sport 2 UK",
+          "names": [
+            "BT Sport 2 FHD UK",
+            "BT Sport 2 HD UK",
+            "BT Sport 2 UK"
+          ]
+        },
+        {
+          "source_id": "TNT.Sports.3.HD.uk",
+          "id": "BT Sport 3 UK",
+          "names": [
+            "BT Sport 3 FHD UK",
+            "BT Sport 3 HD UK",
+            "BT Sport 3 UK"
+          ]
+        },
+        {
+          "source_id": "TNT.Sports.4.HD.uk",
+          "id": "BT Sport ESPN UK",
+          "names": [
+            "BT Sport ESPN HD UK",
+            "BT Sport ESPN UK"
+          ]
+        },
+        {
+          "source_id": "ITV1.HD.uk",
+          "id": "ITV HD UK",
+          "names": [
+            "ITV FHD UK"
+          ]
+        },
+        {
+          "source_id": "Premier.Sports.1.HD.uk",
+          "id": "Premier Sports UK",
+          "names": [
+            "Premier Sports FHD UK"
+          ]
+        },
+        {
+          "source_id": "SkySpCricket.HD.uk",
+          "id": "Sky Sports Cricket HD UK",
+          "names": [
+            "Sky Sports Cricket FHD UK"
+          ]
+        },
+        {
+          "source_id": "SkySpCricket.HD.uk",
+          "id": "Sky Sports 2 UK",
+          "names": [
+            "Sky Sports Cricket HD UK",
+            "Sky Sports Cricket UK"
+          ]
+        },
+        {
+          "source_id": "SkySp.F1.HD.uk",
+          "id": "Sky Sports F1 UK",
+          "names": [
+            "Sky Sports F1 FHD UK",
+            "Sky Sports F1 HD UK",
+            "Sky Sports F1 UK"
+          ]
+        },
+        {
+          "source_id": "SkySp.Golf.HD.uk",
+          "id": "Sky Sports Golf HD UK",
+          "names": [
+            "Sky Sports Golf FHD UK"
+          ]
+        },
+        {
+          "source_id": "SkySp.Golf.HD.uk",
+          "id": "Sky Sports 4 UK",
+          "names": [
+            "Sky Sports Golf HD UK",
+            "Sky Sports Golf UK"
+          ]
+        },
+        {
+          "source_id": "SkySpMainEvHD.uk",
+          "id": "Sky Sports Main Event HD UK",
+          "names": [
+            "Sky Sports Main Event FHD UK"
+          ]
+        },
+        {
+          "source_id": "SkySpMainEvHD.uk",
+          "id": "Sky Sports 1 UK",
+          "names": [
+            "Sky Sports Main Event HD UK",
+            "Sky Sports Main Event UK"
+          ]
+        },
+        {
+          "source_id": "SkySp.PL.HD.uk",
+          "id": "Sky Sports Premier League HD UK",
+          "names": [
+            "Sky Sports Premier League FHD UK"
+          ]
+        },
+        {
+          "source_id": "SkySp.PL.HD.uk",
+          "id": "Sky Sports 5 UK",
+          "names": [
+            "Sky Sports Premier League HD UK",
+            "Sky Sports Premier League UK"
+          ]
+        },
+        {
+          "source_id": "SkySp.ActionHD.uk",
+          "id": "Sky Sports 3 UK",
+          "names": [
+            "Sky Sports Action HD UK",
+            "Sky Sports Action UK"
+          ]
+        },
+        {
+          "source_id": "SkySp.Mix.HD.uk",
+          "id": "Sky Sports Mix HD UK",
+          "names": [
+            "Sky Sports Mix HD UK"
+          ]
+        },
+        {
+          "source_id": "SkySp.News.HD.uk",
+          "id": "Sky Sports News UK",
+          "names": [
+            "Sky Sports News HQ UK"
+          ]
         }
       ]
     },
@@ -309,6 +456,192 @@
           "id": "beIN Sports 7 ARB",
           "names": [
             "beIN Sports 7 FHD HEVC VIP SPORTS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EPGShare US",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
+      "channels": [
+        {
+          "source_id": "beIN.Sports.USA.HD.us2",
+          "id": "beIN Sports (English) (BEIN)",
+          "names": [
+            "beINSports HD US"
+          ]
+        },
+        {
+          "source_id": "ESPN.HD.us2",
+          "id": "ESPN (ESPN)",
+          "names": [
+            "ESPN 1 HD US",
+            "ESPN 1 US",
+            "ESPN HD US"
+          ]
+        },
+        {
+          "source_id": "ESPN2.HD.us2",
+          "id": "ESPN2 (ESPN2)",
+          "names": [
+            "ESPN 2 FHD US",
+            "ESPN 2 US"
+          ]
+        },
+        {
+          "source_id": "FS1.Fox.Sports.1.HD.us2",
+          "id": "Fox Sports 1 (FS1)",
+          "names": [
+            "Fox Sports 1 HD SPORT INT. US",
+            "Fox Sports 1 HD US",
+            "Fox Sports 1 US",
+            "FS1 VIP US"
+          ]
+        },
+        {
+          "source_id": "FS1.Fox.Sports.1.HD.us2",
+          "id": "Fox Sports 1 (FS1) US",
+          "names": [
+            "Fox Sports HD US"
+          ]
+        },
+        {
+          "source_id": "FS2.Fox.Sports.2.HD.us2",
+          "id": "Fox Sports 2 (FS2)",
+          "names": [
+            "Fox Sports 2 FHD US",
+            "Fox Sports 2 HD SPORT INT. US",
+            "Fox Sports 2 HD US"
+          ]
+        },
+        {
+          "source_id": "MLB.Network.HD.us2",
+          "id": "MLB Network (MLBN)",
+          "names": [
+            "MLB Network HD SPORT INT. US"
+          ]
+        },
+        {
+          "source_id": "NHL.Network.HD.us2",
+          "id": "NHL Network US (NHLTV)",
+          "names": [
+            "NHL Network HD SPORT INT. US",
+            "NHL Network US"
+          ]
+        },
+        {
+          "source_id": "NBA.TV.HD.us2",
+          "id": "NBA TV HDTV (NBA HD) US",
+          "names": [
+            "NBA HD US"
+          ]
+        },
+        {
+          "source_id": "NFL.Network.HD.us2",
+          "id": "The NFL Network (NFL)",
+          "names": [
+            "NFL Network 1 US",
+            "NFL Network 1080i US",
+            "NFL Network US"
+          ]
+        },
+        {
+          "source_id": "NFL.Network.HD.us2",
+          "id": "The NFL Network (NFL)S",
+          "names": [
+            "NFL Network HD US"
+          ]
+        },
+        {
+          "source_id": "Golf.Channel.HD.us2",
+          "id": "GolfChannel.us",
+          "names": [
+            "NBC Golf Channel FHD US",
+            "NBC Golf Channel HD US",
+            "NBC Golf HD US"
+          ]
+        },
+        {
+          "source_id": "NFL.RedZone.HD.us2",
+          "id": "NFLRedZone.us",
+          "names": [
+            "NFL Redzone HD US"
+          ]
+        },
+        {
+          "source_id": "ESPNU.HD.us2",
+          "id": "ESPNU.us",
+          "names": [
+            "ESPN U VIP Sports"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EPGShare Germany",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
+      "channels": [
+        {
+          "source_id": "Sky.Sport.3.de",
+          "id": "SSS Sport 3 DE",
+          "names": [
+            "S Sport 3 FHD DE",
+            "S Sport 3 HD (Live Event) DE"
+          ]
+        },
+        {
+          "source_id": "Sky.Sport.4.de",
+          "id": "SSS Sport 4 DE",
+          "names": [
+            "S Sport 4 FHD DE",
+            "S Sport 4 HD (Live Event) DE"
+          ]
+        },
+        {
+          "source_id": "Sky.Sport.5.de",
+          "id": "SSS Sport 5 DE",
+          "names": [
+            "S Sport 5 FHD DE",
+            "S Sport 5 HD (Live Event) DE"
+          ]
+        },
+        {
+          "source_id": "Sky.Sport.6.de",
+          "id": "SSS Sport 6 DE",
+          "names": [
+            "S Sport 6 FHD DE",
+            "S Sport 6 HD (Live Event) DE"
+          ]
+        },
+        {
+          "source_id": "Sky.Sport.7.de",
+          "id": "SSS Sport 7 DE",
+          "names": [
+            "S Sport 7 FHD DE",
+            "S Sport 7 HD (Live Event) DE"
+          ]
+        },
+        {
+          "source_id": "Sky.Sport.8.de",
+          "id": "SSS Sport 8 DE",
+          "names": [
+            "S Sport 8 FHD DE",
+            "S Sport 8 HD (Live Event) DE"
+          ]
+        },
+        {
+          "source_id": "Sky.Sport.9.de",
+          "id": "SSS Sport 9 DE",
+          "names": [
+            "S Sport 9 FHD DE",
+            "S Sport 9 HD (Live Event) DE"
+          ]
+        },
+        {
+          "source_id": "Sky.Sport.10.de",
+          "id": "SSS Sport 10 DE",
+          "names": [
+            "S Sport 10 FHD DE"
           ]
         }
       ]

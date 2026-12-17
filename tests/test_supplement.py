@@ -63,3 +63,19 @@ class SupplementTests(unittest.TestCase):
         data=XML.replace(b'20261217',b'20260717').replace(b'+0100',b'+0200')
         p=parse(data,{'remote'},NOW.replace(month=7))['remote'][0]
         self.assertEqual(p.get('start'),'20260717185000 +0000')
+
+class DownloadBoundsTests(unittest.TestCase):
+    def test_compressed_feed_can_exceed_download_size_after_inflation(self):
+        import gzip, io
+        from unittest.mock import patch
+        from supplement_epg import fetch
+        xml=b'<tv>'+b' '*1000+b'</tv>'
+        with patch('supplement_epg.MAX_BYTES',100), patch('supplement_epg.MAX_XML_BYTES',2000), patch('supplement_epg.urllib.request.urlopen',return_value=io.BytesIO(gzip.compress(xml))):
+            self.assertEqual(fetch('https://example.invalid/feed.gz'),xml)
+    def test_compressed_feed_cannot_exceed_xml_limit(self):
+        import gzip, io
+        from unittest.mock import patch
+        from supplement_epg import fetch
+        with patch('supplement_epg.MAX_XML_BYTES',100), patch('supplement_epg.urllib.request.urlopen',return_value=io.BytesIO(gzip.compress(b' '*101))):
+            with self.assertRaisesRegex(ValueError,'XML limit'):
+                fetch('https://example.invalid/feed.gz')
