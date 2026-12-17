@@ -51,3 +51,16 @@ python -m unittest discover -s tests -v
 python merge_epg.py
 ```
 
+
+
+## Zusaetzliches EPG fuer fehlende Sender
+
+`--supplements supplemental-sources.json` ergaenzt ausschliesslich explizit zugeordnete Sender, fuer die die Hauptquellen keine noch laufenden/kuenftigen Sendungen liefern. Bereits vorhandene Hauptprogramme bleiben unveraendert; auch teilweise befuellte Sender werden nicht aufgefuellt. Keine unscharfe Namenssuche und keine aus Suchergebnissen erfundenen Sendungen.
+
+Die Konfiguration enthaelt 40 Zuordnungen: 18 Alias-IDs fuer deutsche Sky- und franzoesische beIN-Sender aus vorhandenen Rytec-Daten; 6 Sky-Sport-Austria-Sender aus OpenEPG; 9 britische Sender aus EPGShare UK; 7 beIN-MENA-Sender aus EPGShare. Diese Anzahl bezeichnet konfigurierte Zuordnungen, keine Garantie verfuegbarer Sendungen. Nur aktuelle, gueltige Sendungen mit Titel und expliziter Anfangs-/Endzeit werden uebernommen. UTC-Umrechnung beruecksichtigt die vom Anbieter gelieferten Zeitzonen.
+
+Zusatzquellen sind optional: HTTP-Fehler, ungueltige XML-Dateien oder fehlende Sender werden unter `supplements` in status.json protokolliert. Die funktionierenden Hauptquellen koennen weiterhin veroeffentlicht werden. Die Ergaenzungen werden bei jeder Neuerstellung abgerufen; der bisherige Zweitagesrhythmus bleibt bestehen. Eine Konfigurationsaenderung per Push erzwingt einen Neubau. Kurzfristige Aenderungen und kuerzere Vorschaufenster koennen bis zur naechsten Neuerstellung Luecken verursachen.
+
+Sky Sport Austria 2–7 und TNT Sports 1–4 benoetigen die IDs `SkySportAustria2.at` bis `SkySportAustria7.at` beziehungsweise `TNTSports1.uk` bis `TNTSports4.uk` in der IPTV-Liste. Mehrere SD/HD/FHD-Varianten desselben Programms duerfen dieselbe ID verwenden. Die korrigierten privaten Listen werden nicht in diesem oeffentlichen Repository gespeichert. Anbieter-eigene wechselnde Eventplaetze (z.B. Paramount+ 1) werden ohne belegte Belegung nicht zugeordnet. Spanische Quellen bleiben ausgeschlossen.
+
+Eine Programmquelle kann nur den allgemeinen Titel einer Uebertragung liefern (z.B. UEFA Conference League statt Mannschaftsnamen). Der Workflow uebernimmt die gelieferten Angaben und erfindet keine Details. Die Zuordnung bestaetigt nicht den tatsaechlichen Streaminhalt eines IPTV-Anbieters.

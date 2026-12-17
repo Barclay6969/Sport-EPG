@@ -1,0 +1,317 @@
+{
+  "aliases": [
+    {
+      "source_id": "SkySport1.de",
+      "id": "SSS Sport 1 DE",
+      "names": [
+        "S Sport 1 FHD DE",
+        "Sky Sport 1 DE",
+        "Sky Sport 4K Ultra DE"
+      ]
+    },
+    {
+      "source_id": "SkySport2.de",
+      "id": "SSS Sport 2 DE",
+      "names": [
+        "S Sport 2 FHD DE",
+        "S Sport 2 HD DE"
+      ]
+    },
+    {
+      "source_id": "SkySportNewsHD.de",
+      "id": "Sky Sport News DE",
+      "names": [
+        "Sky Sport News HD DE"
+      ]
+    },
+    {
+      "source_id": "SkySportTennis.de",
+      "id": "SSS Sport Tennis DE",
+      "names": [
+        "Sky Sport Tennis FHD DE"
+      ]
+    },
+    {
+      "source_id": "SkySportTopEvent.de",
+      "id": "SSS Sport Top Event DE",
+      "names": [
+        "Sky Sport Top Event FHD DE"
+      ]
+    },
+    {
+      "source_id": "SkySportPremierLeague.de",
+      "id": "SSS Sport Premier Leaque DE",
+      "names": [
+        "Sky Sport Premier League FHD DE"
+      ]
+    },
+    {
+      "source_id": "SkySportF1.de",
+      "id": "SSS Sport F1 DE",
+      "names": [
+        "S S F1 FHD DE"
+      ]
+    },
+    {
+      "source_id": "SkySportMix.de",
+      "id": "SSS Sport Mix DE",
+      "names": [
+        "Sky Sport Mix FHD DE"
+      ]
+    },
+    {
+      "source_id": "SkySportGolf.de",
+      "id": "SSS Sport Golf DE",
+      "names": [
+        "Sky Sport Golf FHD DE"
+      ]
+    },
+    {
+      "source_id": "beinSports1.fr",
+      "id": "beINSport1.fr",
+      "names": [
+        "beIN SPORts 1 FHD FR"
+      ]
+    },
+    {
+      "source_id": "beinSports2.fr",
+      "id": "beINSport2.fr",
+      "names": [
+        "beIN SPORts 2 FHD FR"
+      ]
+    },
+    {
+      "source_id": "beinSports3.fr",
+      "id": "beINSport3.fr",
+      "names": [
+        "beIN SPORts 3 FHD FR"
+      ]
+    },
+    {
+      "source_id": "Bein4Max.fr",
+      "id": "BeInSportMax4.fr",
+      "names": [
+        "beIN Sports MAX 4 FHD FR"
+      ]
+    },
+    {
+      "source_id": "Bein5Max.fr",
+      "id": "BeInSportMax5.fr",
+      "names": [
+        "beIN Sports MAX 5 FHD FR"
+      ]
+    },
+    {
+      "source_id": "Bein6Max.fr",
+      "id": "BeInSportMax6.fr",
+      "names": [
+        "beIN Sports MAX 6 FHD FR"
+      ]
+    },
+    {
+      "source_id": "Bein7Max.fr",
+      "id": "BeInSportMax7.fr",
+      "names": [
+        "beIN Sports MAX 7 FHD FR"
+      ]
+    },
+    {
+      "source_id": "Bein8Max.fr",
+      "id": "BeInSportMax8.fr",
+      "names": [
+        "beIN Sports MAX 8 FHD FR"
+      ]
+    },
+    {
+      "source_id": "Bein9Max.fr",
+      "id": "BeInSportMax9.fr",
+      "names": [
+        "beIN Sports MAX 9 FHD FR"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenEPG Austria",
+      "url": "https://www.open-epg.com/files/austria.xml.gz",
+      "channels": [
+        {
+          "source_id": "SkySportAustria2.at",
+          "id": "SkySportAustria2.at",
+          "names": [
+            "S Sport Austria 2 AT VIP SPORTS",
+            "S Sport Austria 2 FHD AT VIP SPORTS",
+            "S Sport Austria 2 HD AT VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "SkySportAustria3.at",
+          "id": "SkySportAustria3.at",
+          "names": [
+            "S Sport Austria 3 AT VIP SPORTS",
+            "S Sport Austria 3 FHD AT VIP SPORTS",
+            "S Sport Austria 3 HD AT VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "SkySportAustria4.at",
+          "id": "SkySportAustria4.at",
+          "names": [
+            "S Sport Austria 4 AT VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "SkySportAustria5.at",
+          "id": "SkySportAustria5.at",
+          "names": [
+            "S Sport Austria 5 AT VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "SkySportAustria6.at",
+          "id": "SkySportAustria6.at",
+          "names": [
+            "S Sport Austria 6 AT VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "SkySportAustria7.at",
+          "id": "SkySportAustria7.at",
+          "names": [
+            "S Sport Austria 7 AT VIP SPORTS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EPGShare UK",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
+      "channels": [
+        {
+          "source_id": "TNT.Sports.1.HD.uk",
+          "id": "TNTSports1.uk",
+          "names": [
+            "TNT Sports 1 FHD VIP Sports",
+            "TNT Sports 1 HD VIP Sports"
+          ]
+        },
+        {
+          "source_id": "TNT.Sports.2.HD.uk",
+          "id": "TNTSports2.uk",
+          "names": [
+            "TNT Sports 2 FHD VIP Sports",
+            "TNT Sports 2 HD VIP Sports"
+          ]
+        },
+        {
+          "source_id": "TNT.Sports.3.HD.uk",
+          "id": "TNTSports3.uk",
+          "names": [
+            "TNT Sports 3 FHD VIP Sports",
+            "TNT Sports 3 HD VIP Sports"
+          ]
+        },
+        {
+          "source_id": "TNT.Sports.4.HD.uk",
+          "id": "TNTSports4.uk",
+          "names": [
+            "TNT Sports 4 FHD VIP Sports",
+            "TNT Sports 4 HD VIP Sports"
+          ]
+        },
+        {
+          "source_id": "Sky.Sports.Football.HD.uk",
+          "id": "Sky Sports Football HD UK",
+          "names": [
+            "Sky Sports Football FHD UK",
+            "Sky Sports Football HD UK",
+            "Sky Sports Football UK"
+          ]
+        },
+        {
+          "source_id": "ITV2.HD.uk",
+          "id": "ITV2 HD UK",
+          "names": [
+            "ITV2 FHD UK"
+          ]
+        },
+        {
+          "source_id": "ITV3.HD.uk",
+          "id": "ITV3 HD UK",
+          "names": [
+            "ITV3 FHD UK"
+          ]
+        },
+        {
+          "source_id": "ITV4.HD.uk",
+          "id": "ITV4 HD UK",
+          "names": [
+            "ITV4 FHD UK"
+          ]
+        },
+        {
+          "source_id": "Racing.TV.HD.uk",
+          "id": "Racing UK",
+          "names": [
+            "Racing FHD UK"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EPGShare beIN MENA",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz",
+      "channels": [
+        {
+          "source_id": "beIN_SPORTS1_DIGITAL_Mono_EN.bein",
+          "id": "beIN Sports 1 ARB",
+          "names": [
+            "beIN Sports 1 FHD HEVC VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "beIN_SPORTS2_DIGITAL_Mono_EN.bein",
+          "id": "beIN Sports 2 ARB",
+          "names": [
+            "beIN Sports 2 FHD HEVC VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "beIN_SPORTS3_DIGITAL_Mono_EN.bein",
+          "id": "beIN Sports 3 ARB",
+          "names": [
+            "beIN Sports 3 FHD HEVC VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "beIN_SPORTS4_DIGITAL_Mono_EN.bein",
+          "id": "beIN Sports 4 ARB",
+          "names": [
+            "beIN Sports 4 FHD HEVC VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "beIN_SPORTS5_DIGITAL_Mono_EN.bein",
+          "id": "beIN Sports 5 ARB",
+          "names": [
+            "beIN Sports 5 FHD HEVC VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "beIN_SPORTS66_DIGITAL_Mono-01_EN.bein",
+          "id": "beIN Sports 6 ARB",
+          "names": [
+            "beIN Sports 6 FHD HEVC VIP SPORTS"
+          ]
+        },
+        {
+          "source_id": "beIN_SPORTS7_DIGITAL_Mono_EN.bein",
+          "id": "beIN Sports 7 ARB",
+          "names": [
+            "beIN Sports 7 FHD HEVC VIP SPORTS"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -15,6 +15,8 @@ on:
       - merge_epg.py
       - automation.py
       - sources.json
+      - supplemental-sources.json
+      - supplement_epg.py
       - tests/**
       - .github/workflows/update-epg.yml
 permissions:
@@ -37,7 +39,7 @@ jobs:
         id: cadence
         env:
           GH_TOKEN: ${{ github.token }}
-          FORCE_UPDATE: ${{ inputs.force || false }}
+          FORCE_UPDATE: ${{ inputs.force || github.event_name == 'push' }}
         shell: bash
         run: |
           set -euo pipefail
@@ -62,7 +64,7 @@ jobs:
           if skipped:
               print('Spanische Quellen auf Benutzerwunsch bis auf Weiteres ausgelassen: ' + ', '.join(skipped))
           PYTHON
-          python merge_epg.py --sources effective-sources.json --previous previous/Sport.xml.gz
+          python merge_epg.py --sources effective-sources.json --previous previous/Sport.xml.gz --supplements supplemental-sources.json
           python - <<'PYTHON'
           import json
           from pathlib import Path
@@ -127,3 +129,4 @@ jobs:
       - name: Bereits aktuell
         if: steps.cadence.outputs.run != 'true'
         run: echo 'Kein neuer Download erforderlich; letzte faellige Ausgabe ist vollstaendig vorhanden.' >> "$GITHUB_STEP_SUMMARY"
+

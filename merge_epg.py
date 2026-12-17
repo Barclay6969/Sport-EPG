@@ -79,7 +79,7 @@ def channel_ids(value, source_name, aliases=None):
                 values.append(alias)
     return values
 
-def merge(sources, directory, output, now, cache=None, aliases=None):
+def merge(sources, directory, output, now, cache=None, aliases=None, supplements=None):
     database = sqlite3.connect(directory / 'epg.sqlite')
     database.execute('CREATE TABLE channels (id TEXT PRIMARY KEY, xml BLOB)')
     database.execute('CREATE TABLE programmes (channel TEXT, start TEXT, stop TEXT, xml BLOB, PRIMARY KEY(channel,start))')
@@ -168,6 +168,9 @@ def merge(sources, directory, output, now, cache=None, aliases=None):
     spanish = [s for s in report['sources'] if s['name'].startswith('spain')]
     if spanish and not any(s['future_programmes'] for s in spanish):
         raise ValueError('All Spanish feeds are outdated; publication aborted')
+    if supplements:
+        from supplement_epg import apply
+        report['supplements'] = apply(database, supplements, now)
     output.mkdir(parents=True, exist_ok=True)
     pending = output / 'Sport.xml.pending'
     with pending.open('wb') as stream:
@@ -197,6 +200,7 @@ def merge(sources, directory, output, now, cache=None, aliases=None):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--sources', type=Path, default=Path('sources.json'))
+    parser.add_argument('--supplements', type=Path, help='Optional explicit fallback channel configuration')
     parser.add_argument('--output', type=Path, default=Path('dist'))
     parser.add_argument('--cache', type=Path)
     parser.add_argument('--previous', type=Path, help='Preserve matching legacy Spanish IDs from the previous XMLTV output')
@@ -205,9 +209,10 @@ def main():
     now = dt.datetime.fromisoformat(args.now) if args.now else dt.datetime.now(UTC)
     with tempfile.TemporaryDirectory() as work:
         aliases = legacy_spanish_ids(args.previous) if args.previous else None
-        report = merge(json.loads(args.sources.read_text()), Path(work), args.output, now, args.cache, aliases)
+        report = merge(json.loads(args.sources.read_text()), Path(work), args.output, now, args.cache, aliases, json.loads(args.supplements.read_text()) if args.supplements else None)
     print(json.dumps({k: v for k, v in report.items() if k != 'sources'}, indent=2))
 
 if __name__ == '__main__':
     main()
+
 
